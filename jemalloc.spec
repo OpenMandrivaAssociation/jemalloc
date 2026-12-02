@@ -11,7 +11,7 @@ Version:	5.3.1
 Release:	1
 Group:		System/Libraries
 License:	BSD
-URL:		https://www.canonware.com/jemalloc/
+URL:		https://jemalloc.net/
 Source0:	https://github.com/jemalloc/jemalloc/releases/download/%{version}/%{name}-%{version}.tar.bz2
 # GCC 16 moved std::__throw_bad_alloc() out of <new>/functexcept.h
 Patch0:		jemalloc-5.3.1-gcc16-throw-bad-alloc.patch
